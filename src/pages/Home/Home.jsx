@@ -25,6 +25,12 @@ function Home() {
     ))
   }
 
+  const editTodo = (id, newText) => {
+    setTodos(todos.map(todo => 
+      todo.id === id ? { ...todo, text: newText } : todo
+    ))
+  }
+
   return (
     <div className="home-container">
       <h1 className="home-title">Užduočių sąrašas</h1>
@@ -32,7 +38,8 @@ function Home() {
       <TodoList 
         todos={todos} 
         deleteTodo={deleteTodo} 
-        toggleComplete={toggleComplete} 
+        toggleComplete={toggleComplete}
+        editTodo={editTodo} 
       />
     </div>
   )

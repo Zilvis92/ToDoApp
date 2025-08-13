@@ -2,62 +2,81 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 4px auto;
-  color: #fff;
-  background: linear-gradient(
-    90deg,
-    rgba(255, 118, 20, 1) 0%,
-    rgba(255, 84, 17, 1) 100%
-  );
-  padding: 16px;
-  border-radius: 5px;
-  width: 90%;
+  padding: 12px 16px;
+  margin: 8px 0;
+  background: linear-gradient(90deg, #ff8a00 0%, #e52e71 100%);
+  border-radius: 8px;
+  color: white;
 }
 
-.todo-item:nth-child(4n + 1) {
-  background: linear-gradient(
-    90deg,
-    rgba(93, 12, 255, 1) 0%,
-    rgba(155, 0, 250, 1) 100%
-  );
-}
-
-.todo-item:nth-child(4n + 2) {
-  background: linear-gradient(
-    90deg,
-    rgba(255, 12, 241, 1) 0%,
-    rgba(250, 0, 135, 1) 100%
-  );
-}
-
-.todo-item:nth-child(4n + 3) {
-  background: linear-gradient(
-    90deg,
-    rgba(20, 159, 255, 1) 0%,
-    rgba(17, 122, 255, 1) 100%
-  );
+.todo-item.completed {
+  opacity: 0.7;
+  text-decoration: line-through;
 }
 
 .todo-text {
+  flex-grow: 1;
   cursor: pointer;
+  padding: 8px;
 }
 
-.completed {
-  text-decoration: line-through;
-  opacity: 0.6;
+.edit-input {
+  flex-grow: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  margin-right: 8px;
 }
 
-.icons {
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
   display: flex;
   align-items: center;
-  font-size: 24px;
-  cursor: pointer;
+  gap: 6px;
+  font-weight: 500;
 }
 
-.delete-icon {
-  margin-right: 5px;
-  color: #fff;
-  background: none;
-  border: none;
-  cursor: pointer;
+.edit-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.delete-btn {
+  background: #f44336;
+  color: white;
+}
+
+.save-btn {
+  background: #2196F3;
+  color: white;
+}
+
+.cancel-btn {
+  background: #ff9800;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.edit-mode {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  gap: 8px;
 }

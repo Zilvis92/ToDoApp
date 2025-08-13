@@ -1,7 +1,7 @@
 import TodoItem from '../TodoItem/TodoItem.jsx';
 import './TodoList.css';
 
-function TodoList({ todos, deleteTodo, toggleComplete }) {
+function TodoList({ todos, deleteTodo, toggleComplete, editTodo }) {
   return (
     <div className="todo-list">
       {todos.map(todo => (
@@ -10,6 +10,7 @@ function TodoList({ todos, deleteTodo, toggleComplete }) {
           todo={todo}
           deleteTodo={deleteTodo}
           toggleComplete={toggleComplete}
+          editTodo={editTodo}
         />
       ))}
     </div>
