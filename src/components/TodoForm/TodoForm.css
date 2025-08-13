@@ -1,15 +1,23 @@
 .todo-form {
-  margin-bottom: 32px;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 32px;
+}
+
+.input-group {
+  display: flex;
+  width: 100%;
 }
 
 .todo-input {
-  padding: 14px 32px 14px 16px;
-  border-radius: 4px 0 0 4px;
+  flex: 1;
+  padding: 14px 16px;
   border: 2px solid #5d0cff;
+  border-radius: 4px 0 0 4px;
   outline: none;
-  width: 320px;
+  font-size: 16px;
   background: transparent;
-  color: #fff;
+  color: white;
 }
 
 .todo-input::placeholder {
@@ -17,29 +25,25 @@
 }
 
 .todo-button {
-  padding: 16px;
-  border: none;
-  border-radius: 0 4px 4px 0;
-  cursor: pointer;
-  outline: none;
+  padding: 14px 24px;
   background: linear-gradient(
     90deg,
     rgba(93, 12, 255, 1) 0%,
     rgba(155, 0, 250, 1) 100%
   );
-  color: #fff;
-  text-transform: capitalize;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-size: 16px;
+  white-space: nowrap;
+  transition: all 0.3s ease;
 }
 
-.todo-input.edit {
-  border: 2px solid #149fff;
-}
-
-.todo-button.edit {
+.todo-button:hover {
   background: linear-gradient(
     90deg,
-    rgba(20, 159, 255, 1) 0%,
-    rgba(17, 122, 255, 1) 100%
+    rgba(93, 12, 255, 0.9) 0%,
+    rgba(155, 0, 250, 0.9) 100%
   );
-  padding: 16px 22px;
 }

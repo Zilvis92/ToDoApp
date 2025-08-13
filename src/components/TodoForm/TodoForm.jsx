@@ -13,14 +13,16 @@ function TodoForm({ addTodo }) {
 
   return (
     <form className="todo-form" onSubmit={handleSubmit}>
-      <input
-        type="text"
-        value={text}
-        onChange={(e) => setText(e.target.value)}
-        placeholder="Įveskite užduotį..."
-        className="todo-input"
-      />
-      <button type="submit" className="todo-button">Pridėti</button>
+      <div className="input-group">
+        <input
+          type="text"
+          value={text}
+          onChange={(e) => setText(e.target.value)}
+          placeholder="Įveskite užduotį..."
+          className="todo-input"
+        />
+        <button type="submit" className="todo-button">Pridėti</button>
+      </div>
     </form>
   )
 }
