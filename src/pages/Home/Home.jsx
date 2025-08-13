@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import TodoForm from '../components/TodoForm';
-import TodoList from '../components/TodoList';
+import TodoForm from '../../components/TodoForm/TodoForm';
+import TodoList from '../../components/TodoList/TodoList';
+import './Home.css';
 
 function Home() {
   const [todos, setTodos] = useState([])
@@ -25,8 +26,8 @@ function Home() {
   }
 
   return (
-    <div>
-      <h1>Užduočių sąrašas</h1>
+    <div className="home-container">
+      <h1 className="home-title">Užduočių sąrašas</h1>
       <TodoForm addTodo={addTodo} />
       <TodoList 
         todos={todos} 

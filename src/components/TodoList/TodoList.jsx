@@ -1,8 +1,9 @@
-import TodoItem from './TodoItem';
+import TodoItem from '../TodoItem/TodoItem.jsx';
+import './TodoList.css';
 
 function TodoList({ todos, deleteTodo, toggleComplete }) {
   return (
-    <ul>
+    <div className="todo-list">
       {todos.map(todo => (
         <TodoItem
           key={todo.id}
@@ -11,7 +12,7 @@ function TodoList({ todos, deleteTodo, toggleComplete }) {
           toggleComplete={toggleComplete}
         />
       ))}
-    </ul>
+    </div>
   )
 }
 
