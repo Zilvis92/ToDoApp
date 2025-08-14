@@ -1,4 +1,4 @@
-.todo-form {
+/* .todo-form {
   width: 100%;
   max-width: 600px;
   margin: 0 auto 32px;
@@ -46,4 +46,43 @@
     rgba(93, 12, 255, 0.9) 0%,
     rgba(155, 0, 250, 0.9) 100%
   );
+} */
+
+.open-modal-btn {
+  padding: 10px 15px;
+  background-color: #4cafef;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.modal-buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.todo-input,
+.todo-select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+}
+
+.todo-button {
+  background-color: #4cafef;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.cancel-btn {
+  background-color: #ccc;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 6px;
 }

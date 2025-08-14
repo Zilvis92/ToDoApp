@@ -6,11 +6,11 @@ import './Home.css';
 function Home() {
   const [todos, setTodos] = useState([])
 
-  const addTodo = (text) => {
+  const addTodo = ({ text, status }) => {
     const newTodo = {
       id: Date.now(),
       text,
-      completed: false
+      completed: status === 'completed'
     }
     setTodos([...todos, newTodo])
   }
